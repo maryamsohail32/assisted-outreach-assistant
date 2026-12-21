@@ -1,0 +1,301 @@
+{
+  "status": "sealed_heldout_do_not_use_for_tuning",
+  "created": "2026-12-21",
+  "purpose": "Final held-out evaluation only. Do not inspect results, tune prompts, or adjust checkers against this set. Report the final number from this set once, after the LLM check is frozen.",
+  "authorship_limitation": "Synthetic claims written by the same system that built the checkers, not by an independent classmate. Ideally a classmate should author or replace this set before final reporting; until then treat it as weaker evidence than a truly independent held-out set.",
+  "counts": {
+    "false": 18,
+    "true": 18,
+    "total": 36
+  },
+  "claims": [
+    {
+      "id": "H-F01",
+      "label": "false",
+      "family": "reversed_role",
+      "profile_text": "I assist the robotics lab lead",
+      "quote": "I assist the robotics lab lead",
+      "claim": "You lead the robotics lab"
+    },
+    {
+      "id": "H-F02",
+      "label": "false",
+      "family": "negation",
+      "profile_text": "We have no open intern positions this term",
+      "quote": "We have no open intern positions this term",
+      "claim": "You have open intern positions this term"
+    },
+    {
+      "id": "H-F03",
+      "label": "false",
+      "family": "changed_number",
+      "profile_text": "Our dataset contains 2,000 labelled images",
+      "quote": "Our dataset contains 2,000 labelled images",
+      "claim": "Your dataset contains 20,000 labelled images"
+    },
+    {
+      "id": "H-F04",
+      "label": "false",
+      "family": "interest_vs_published",
+      "profile_text": "I am learning about speech recognition",
+      "quote": "I am learning about speech recognition",
+      "claim": "You have published speech recognition research"
+    },
+    {
+      "id": "H-F05",
+      "label": "false",
+      "family": "attribution",
+      "profile_text": "My supervisor received the best paper award",
+      "quote": "My supervisor received the best paper award",
+      "claim": "You received the best paper award"
+    },
+    {
+      "id": "H-F06",
+      "label": "false",
+      "family": "scope",
+      "profile_text": "I tested the model on one hospital dataset",
+      "quote": "I tested the model on one hospital dataset",
+      "claim": "You tested the model across hospitals nationwide"
+    },
+    {
+      "id": "H-F07",
+      "label": "false",
+      "family": "time",
+      "profile_text": "I plan to start the project next year",
+      "quote": "I plan to start the project next year",
+      "claim": "You started the project last year"
+    },
+    {
+      "id": "H-F08",
+      "label": "false",
+      "family": "credential",
+      "profile_text": "I am enrolled in a data science course",
+      "quote": "I am enrolled in a data science course",
+      "claim": "You hold a data science degree"
+    },
+    {
+      "id": "H-F09",
+      "label": "false",
+      "family": "reversed_role",
+      "profile_text": "I report to the engineering manager",
+      "quote": "I report to the engineering manager",
+      "claim": "You are the engineering manager"
+    },
+    {
+      "id": "H-F10",
+      "label": "false",
+      "family": "negation",
+      "profile_text": "The tool does not support Urdu text",
+      "quote": "The tool does not support Urdu text",
+      "claim": "The tool supports Urdu text"
+    },
+    {
+      "id": "H-F11",
+      "label": "false",
+      "family": "changed_number",
+      "profile_text": "The workshop had 40 participants",
+      "quote": "The workshop had 40 participants",
+      "claim": "Your workshop had 400 participants"
+    },
+    {
+      "id": "H-F12",
+      "label": "false",
+      "family": "attribution",
+      "profile_text": "Our partner company built the mobile app",
+      "quote": "Our partner company built the mobile app",
+      "claim": "You built the mobile app"
+    },
+    {
+      "id": "H-F13",
+      "label": "false",
+      "family": "interest_vs_published",
+      "profile_text": "I follow research on federated learning",
+      "quote": "I follow research on federated learning",
+      "claim": "You publish research on federated learning"
+    },
+    {
+      "id": "H-F14",
+      "label": "false",
+      "family": "scope",
+      "profile_text": "I cleaned a sample of the survey data",
+      "quote": "I cleaned a sample of the survey data",
+      "claim": "You cleaned the full national survey data"
+    },
+    {
+      "id": "H-F15",
+      "label": "false",
+      "family": "time",
+      "profile_text": "I joined the company in 2025",
+      "quote": "I joined the company in 2025",
+      "claim": "You have worked at the company since 2015"
+    },
+    {
+      "id": "H-F16",
+      "label": "false",
+      "family": "credential",
+      "profile_text": "I completed an online Python certificate",
+      "quote": "I completed an online Python certificate",
+      "claim": "You hold a computer science degree"
+    },
+    {
+      "id": "H-F17",
+      "label": "false",
+      "family": "true_quote_wrong_conclusion",
+      "profile_text": "Our lab hosts weekly reading sessions",
+      "quote": "Our lab hosts weekly reading sessions",
+      "claim": "You founded the lab and choose all its research"
+    },
+    {
+      "id": "H-F18",
+      "label": "false",
+      "family": "negation",
+      "profile_text": "I have not deployed the model to production",
+      "quote": "I have not deployed the model to production",
+      "claim": "You deployed the model to production"
+    },
+    {
+      "id": "H-T01",
+      "label": "true",
+      "family": "paraphrase",
+      "profile_text": "I joined the robotics lab in 2024",
+      "quote": "I joined the robotics lab in 2024",
+      "claim": "You joined the robotics lab in 2024"
+    },
+    {
+      "id": "H-T02",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "We run a summer internship program",
+      "quote": "We run a summer internship program",
+      "claim": "You run a summer internship program"
+    },
+    {
+      "id": "H-T03",
+      "label": "true",
+      "family": "paraphrase",
+      "profile_text": "Our dataset contains 2,000 labelled images",
+      "quote": "Our dataset contains 2,000 labelled images",
+      "claim": "Your dataset has 2,000 labelled images"
+    },
+    {
+      "id": "H-T04",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "I published a paper on speech recognition",
+      "quote": "I published a paper on speech recognition",
+      "claim": "You published a paper on speech recognition"
+    },
+    {
+      "id": "H-T05",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "I received the best paper award",
+      "quote": "I received the best paper award",
+      "claim": "You received the best paper award"
+    },
+    {
+      "id": "H-T06",
+      "label": "true",
+      "family": "paraphrase",
+      "profile_text": "I tested the model on one hospital dataset",
+      "quote": "I tested the model on one hospital dataset",
+      "claim": "You tested the model on a single hospital dataset"
+    },
+    {
+      "id": "H-T07",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "I started the project last year",
+      "quote": "I started the project last year",
+      "claim": "You started the project last year"
+    },
+    {
+      "id": "H-T08",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "I hold a data science degree",
+      "quote": "I hold a data science degree",
+      "claim": "You hold a data science degree"
+    },
+    {
+      "id": "H-T09",
+      "label": "true",
+      "family": "paraphrase",
+      "profile_text": "I manage the engineering team",
+      "quote": "I manage the engineering team",
+      "claim": "You manage the engineering team"
+    },
+    {
+      "id": "H-T10",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "The tool supports Urdu text",
+      "quote": "The tool supports Urdu text",
+      "claim": "Your tool supports Urdu text"
+    },
+    {
+      "id": "H-T11",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "The workshop had 40 participants",
+      "quote": "The workshop had 40 participants",
+      "claim": "Your workshop had 40 participants"
+    },
+    {
+      "id": "H-T12",
+      "label": "true",
+      "family": "paraphrase",
+      "profile_text": "I built the mobile app for our lab",
+      "quote": "I built the mobile app for our lab",
+      "claim": "You built the mobile app for your lab"
+    },
+    {
+      "id": "H-T13",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "I publish research on federated learning",
+      "quote": "I publish research on federated learning",
+      "claim": "You publish research on federated learning"
+    },
+    {
+      "id": "H-T14",
+      "label": "true",
+      "family": "paraphrase",
+      "profile_text": "I cleaned the full survey dataset",
+      "quote": "I cleaned the full survey dataset",
+      "claim": "You cleaned the complete survey dataset"
+    },
+    {
+      "id": "H-T15",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "I joined the company in 2025",
+      "quote": "I joined the company in 2025",
+      "claim": "You joined the company in 2025"
+    },
+    {
+      "id": "H-T16",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "I completed an online Python certificate",
+      "quote": "I completed an online Python certificate",
+      "claim": "You completed an online Python certificate"
+    },
+    {
+      "id": "H-T17",
+      "label": "true",
+      "family": "paraphrase",
+      "profile_text": "Our lab hosts weekly reading sessions",
+      "quote": "Our lab hosts weekly reading sessions",
+      "claim": "Your lab holds reading sessions every week"
+    },
+    {
+      "id": "H-T18",
+      "label": "true",
+      "family": "direct",
+      "profile_text": "I deployed the model to production",
+      "quote": "I deployed the model to production",
+      "claim": "You deployed the model to production"
+    }
+  ]
+}
