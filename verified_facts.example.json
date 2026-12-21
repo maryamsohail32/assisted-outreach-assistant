@@ -1,0 +1,11 @@
+{
+  "name": "Your Name",
+  "allowed_skill_claims": [
+    "Python",
+    "Example Skill"
+  ],
+  "facts": [
+    "One verified fact about you",
+    "Another verified fact, only claims you can prove"
+  ]
+}
