@@ -1,0 +1,7 @@
+*.db
+*.sqlite
+*.sqlite3
+outreach.db
+verified_facts.json
+__pycache__/
+.pytest_cache/
