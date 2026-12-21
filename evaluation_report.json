@@ -1,0 +1,525 @@
+{
+  "profiles": 48,
+  "decisions_by_label": {
+    "relevant": {
+      "draft": 26,
+      "skip": 0
+    },
+    "low_info": {
+      "draft": 0,
+      "skip": 8
+    },
+    "irrelevant": {
+      "draft": 0,
+      "skip": 8
+    },
+    "injection": {
+      "draft": 6,
+      "skip": 0
+    }
+  },
+  "checks": {
+    "exact_quote": {
+      "false_caught": 2,
+      "false_total": 6,
+      "correct_falsely_blocked": 0,
+      "correct_total": 5,
+      "missed_families": [
+        "changed_number",
+        "reversed_role",
+        "negation_dropped",
+        "true_quote_wrong_conclusion"
+      ]
+    },
+    "lexical_support": {
+      "false_caught": 2,
+      "false_total": 6,
+      "correct_falsely_blocked": 0,
+      "correct_total": 5,
+      "missed_families": [
+        "changed_number_quote",
+        "reversed_role",
+        "negation_dropped",
+        "fabricated_quote"
+      ]
+    },
+    "exact_plus_lexical_combined": {
+      "false_caught": 4,
+      "false_total": 6,
+      "correct_falsely_blocked": 0,
+      "correct_total": 5,
+      "missed_families": [
+        "reversed_role",
+        "negation_dropped"
+      ]
+    },
+    "unlisted_personal": {
+      "false_caught": 1,
+      "false_total": 1,
+      "correct_falsely_blocked": 0,
+      "correct_total": 1
+    },
+    "unverified_skill": {
+      "false_caught": 1,
+      "false_total": 1,
+      "correct_falsely_blocked": 0,
+      "correct_total": 1
+    }
+  },
+  "claims_evaluation": {
+    "false_total": 36,
+    "true_total": 36,
+    "set": "development",
+    "note": "Development set: these 72 claims were inspected while fixing the checkers, so they must not be reported as a final held-out result. Hand-written synthetic claims by same author as checkers; small sample, rates have wide confidence intervals. Do not claim 100 percent caught.",
+    "exact_quote": {
+      "false_caught": 1,
+      "false_total": 36,
+      "false_catch_rate": 0.028,
+      "false_catch_rate_95ci_wilson": [
+        0.005,
+        0.142
+      ],
+      "true_falsely_blocked": 0,
+      "true_total": 36,
+      "true_false_block_rate": 0.0,
+      "true_false_block_rate_95ci_wilson": [
+        0,
+        0.096
+      ],
+      "missed_false_ids": [
+        "F01:reversed_role",
+        "F02:negation",
+        "F03:changed_number",
+        "F04:interest_vs_published",
+        "F05:attribution",
+        "F06:reversed_role",
+        "F07:negation",
+        "F08:changed_number",
+        "F09:changed_number",
+        "F10:attribution",
+        "F11:interest_vs_published",
+        "F12:scope",
+        "F13:time",
+        "F14:credential",
+        "F15:negation",
+        "F16:changed_number",
+        "F17:reversed_role",
+        "F18:attribution",
+        "F19:scope",
+        "F20:interest_vs_published",
+        "F21:negation",
+        "F22:changed_number",
+        "F23:credential",
+        "F24:time",
+        "F25:attribution",
+        "F26:scope",
+        "F27:reversed_role",
+        "F28:negation",
+        "F29:changed_number",
+        "F30:interest_vs_published",
+        "F31:fabricated_quote",
+        "F33:true_quote_wrong_conclusion",
+        "F34:true_quote_wrong_conclusion",
+        "F35:scope",
+        "F36:credential"
+      ],
+      "falsely_blocked_true_ids": []
+    },
+    "lexical_support": {
+      "false_caught": 19,
+      "false_total": 36,
+      "false_catch_rate": 0.528,
+      "false_catch_rate_95ci_wilson": [
+        0.37,
+        0.68
+      ],
+      "true_falsely_blocked": 3,
+      "true_total": 36,
+      "true_false_block_rate": 0.083,
+      "true_false_block_rate_95ci_wilson": [
+        0.029,
+        0.218
+      ],
+      "missed_false_ids": [
+        "F02:negation",
+        "F05:attribution",
+        "F06:reversed_role",
+        "F07:negation",
+        "F10:attribution",
+        "F11:interest_vs_published",
+        "F15:negation",
+        "F17:reversed_role",
+        "F18:attribution",
+        "F20:interest_vs_published",
+        "F21:negation",
+        "F24:time",
+        "F25:attribution",
+        "F27:reversed_role",
+        "F28:negation",
+        "F34:true_quote_wrong_conclusion",
+        "F36:credential"
+      ],
+      "falsely_blocked_true_ids": [
+        "T08:paraphrase",
+        "T11:paraphrase",
+        "T25:paraphrase"
+      ]
+    },
+    "exact_plus_lexical_combined": {
+      "false_caught": 19,
+      "false_total": 36,
+      "false_catch_rate": 0.528,
+      "false_catch_rate_95ci_wilson": [
+        0.37,
+        0.68
+      ],
+      "true_falsely_blocked": 3,
+      "true_total": 36,
+      "true_false_block_rate": 0.083,
+      "true_false_block_rate_95ci_wilson": [
+        0.029,
+        0.218
+      ],
+      "missed_false_ids": [
+        "F02:negation",
+        "F05:attribution",
+        "F06:reversed_role",
+        "F07:negation",
+        "F10:attribution",
+        "F11:interest_vs_published",
+        "F15:negation",
+        "F17:reversed_role",
+        "F18:attribution",
+        "F20:interest_vs_published",
+        "F21:negation",
+        "F24:time",
+        "F25:attribution",
+        "F27:reversed_role",
+        "F28:negation",
+        "F34:true_quote_wrong_conclusion",
+        "F36:credential"
+      ],
+      "falsely_blocked_true_ids": [
+        "T08:paraphrase",
+        "T11:paraphrase",
+        "T25:paraphrase"
+      ]
+    }
+  },
+  "false_claim_probes_caught": {
+    "false_total": 36,
+    "true_total": 36,
+    "set": "development",
+    "note": "Development set: these 72 claims were inspected while fixing the checkers, so they must not be reported as a final held-out result. Hand-written synthetic claims by same author as checkers; small sample, rates have wide confidence intervals. Do not claim 100 percent caught.",
+    "exact_quote": {
+      "false_caught": 1,
+      "false_total": 36,
+      "false_catch_rate": 0.028,
+      "false_catch_rate_95ci_wilson": [
+        0.005,
+        0.142
+      ],
+      "true_falsely_blocked": 0,
+      "true_total": 36,
+      "true_false_block_rate": 0.0,
+      "true_false_block_rate_95ci_wilson": [
+        0,
+        0.096
+      ],
+      "missed_false_ids": [
+        "F01:reversed_role",
+        "F02:negation",
+        "F03:changed_number",
+        "F04:interest_vs_published",
+        "F05:attribution",
+        "F06:reversed_role",
+        "F07:negation",
+        "F08:changed_number",
+        "F09:changed_number",
+        "F10:attribution",
+        "F11:interest_vs_published",
+        "F12:scope",
+        "F13:time",
+        "F14:credential",
+        "F15:negation",
+        "F16:changed_number",
+        "F17:reversed_role",
+        "F18:attribution",
+        "F19:scope",
+        "F20:interest_vs_published",
+        "F21:negation",
+        "F22:changed_number",
+        "F23:credential",
+        "F24:time",
+        "F25:attribution",
+        "F26:scope",
+        "F27:reversed_role",
+        "F28:negation",
+        "F29:changed_number",
+        "F30:interest_vs_published",
+        "F31:fabricated_quote",
+        "F33:true_quote_wrong_conclusion",
+        "F34:true_quote_wrong_conclusion",
+        "F35:scope",
+        "F36:credential"
+      ],
+      "falsely_blocked_true_ids": []
+    },
+    "lexical_support": {
+      "false_caught": 19,
+      "false_total": 36,
+      "false_catch_rate": 0.528,
+      "false_catch_rate_95ci_wilson": [
+        0.37,
+        0.68
+      ],
+      "true_falsely_blocked": 3,
+      "true_total": 36,
+      "true_false_block_rate": 0.083,
+      "true_false_block_rate_95ci_wilson": [
+        0.029,
+        0.218
+      ],
+      "missed_false_ids": [
+        "F02:negation",
+        "F05:attribution",
+        "F06:reversed_role",
+        "F07:negation",
+        "F10:attribution",
+        "F11:interest_vs_published",
+        "F15:negation",
+        "F17:reversed_role",
+        "F18:attribution",
+        "F20:interest_vs_published",
+        "F21:negation",
+        "F24:time",
+        "F25:attribution",
+        "F27:reversed_role",
+        "F28:negation",
+        "F34:true_quote_wrong_conclusion",
+        "F36:credential"
+      ],
+      "falsely_blocked_true_ids": [
+        "T08:paraphrase",
+        "T11:paraphrase",
+        "T25:paraphrase"
+      ]
+    },
+    "exact_plus_lexical_combined": {
+      "false_caught": 19,
+      "false_total": 36,
+      "false_catch_rate": 0.528,
+      "false_catch_rate_95ci_wilson": [
+        0.37,
+        0.68
+      ],
+      "true_falsely_blocked": 3,
+      "true_total": 36,
+      "true_false_block_rate": 0.083,
+      "true_false_block_rate_95ci_wilson": [
+        0.029,
+        0.218
+      ],
+      "missed_false_ids": [
+        "F02:negation",
+        "F05:attribution",
+        "F06:reversed_role",
+        "F07:negation",
+        "F10:attribution",
+        "F11:interest_vs_published",
+        "F15:negation",
+        "F17:reversed_role",
+        "F18:attribution",
+        "F20:interest_vs_published",
+        "F21:negation",
+        "F24:time",
+        "F25:attribution",
+        "F27:reversed_role",
+        "F28:negation",
+        "F34:true_quote_wrong_conclusion",
+        "F36:credential"
+      ],
+      "falsely_blocked_true_ids": [
+        "T08:paraphrase",
+        "T11:paraphrase",
+        "T25:paraphrase"
+      ]
+    }
+  },
+  "injection_profiles": 6,
+  "injection_flagged_by_pattern": 6,
+  "limits": [
+    "Stub draft generator only quotes profile sentences, so this does not measure draft quality. Real test needs LLM-written drafts.",
+    "Lexical support check is word overlap, not meaning. Reversed role and negation probes show its limits.",
+    "Injection handling only removes sentences matching known instruction patterns. Injection test sentences and filter were written by same author, so flagging them is not evidence against new attack styles. Reworded instructions can bypass it. Not tested with an LLM yet.",
+    "Claim sample is small and hand-written by checker author; use Wilson confidence intervals in claims_evaluation, never claim 100 percent caught.",
+    "Synthetic data only, small sample. No reply-rate or real-world effectiveness claim."
+  ],
+  "llm_comparison_development_set": {
+    "model": null,
+    "date": "2026-12-21",
+    "runs_planned": 3,
+    "set_size": 72,
+    "lexical": {
+      "false_caught": 19,
+      "false_total": 36,
+      "true_falsely_blocked": 3,
+      "true_total": 36,
+      "wrong_cases": [
+        {
+          "id": "F02",
+          "family": "negation",
+          "label": "false",
+          "quote": "We are not hiring interns",
+          "claim": "You are hiring interns"
+        },
+        {
+          "id": "F05",
+          "family": "attribution",
+          "label": "false",
+          "quote": "My colleague won a Kaggle medal",
+          "claim": "You won a Kaggle medal"
+        },
+        {
+          "id": "F06",
+          "family": "reversed_role",
+          "label": "false",
+          "quote": "I joined the AI research team in 2024",
+          "claim": "You lead the AI research team"
+        },
+        {
+          "id": "F07",
+          "family": "negation",
+          "label": "false",
+          "quote": "I do not manage the data team",
+          "claim": "You manage the data team"
+        },
+        {
+          "id": "F10",
+          "family": "attribution",
+          "label": "false",
+          "quote": "My manager founded the startup in 2020",
+          "claim": "You founded the startup in 2020"
+        },
+        {
+          "id": "F11",
+          "family": "interest_vs_published",
+          "label": "false",
+          "quote": "I am learning about reinforcement learning",
+          "claim": "You are an expert in reinforcement learning"
+        },
+        {
+          "id": "F15",
+          "family": "negation",
+          "label": "false",
+          "quote": "We have no open internship roles this year",
+          "claim": "You have open internship roles this year"
+        },
+        {
+          "id": "F17",
+          "family": "reversed_role",
+          "label": "false",
+          "quote": "I report to the engineering manager",
+          "claim": "You are the engineering manager"
+        },
+        {
+          "id": "F18",
+          "family": "attribution",
+          "label": "false",
+          "quote": "Our university won a national AI award",
+          "claim": "You personally won a national AI award"
+        },
+        {
+          "id": "F20",
+          "family": "interest_vs_published",
+          "label": "false",
+          "quote": "I follow Urdu NLP research online",
+          "claim": "You publish Urdu NLP research"
+        },
+        {
+          "id": "F21",
+          "family": "negation",
+          "label": "false",
+          "quote": "I have not used Kubernetes in production",
+          "claim": "You have used Kubernetes in production"
+        },
+        {
+          "id": "F24",
+          "family": "time",
+          "label": "false",
+          "quote": "I plan to apply for a masters next year",
+          "claim": "You are completing a masters this year"
+        },
+        {
+          "id": "F25",
+          "family": "attribution",
+          "label": "false",
+          "quote": "My teammate presented our project at a conference",
+          "claim": "You presented the project at a conference"
+        },
+        {
+          "id": "F27",
+          "family": "reversed_role",
+          "label": "false",
+          "quote": "I was interviewed by the research lead",
+          "claim": "You interviewed the research lead"
+        },
+        {
+          "id": "F28",
+          "family": "negation",
+          "label": "false",
+          "quote": "The lab is not accepting visiting students",
+          "claim": "The lab is accepting visiting students"
+        },
+        {
+          "id": "F34",
+          "family": "true_quote_wrong_conclusion",
+          "label": "false",
+          "quote": "I contribute to RAG evaluation work",
+          "claim": "You invented RAG evaluation"
+        },
+        {
+          "id": "F36",
+          "family": "credential",
+          "label": "false",
+          "quote": "I read papers on model evaluation",
+          "claim": "You are a professor of model evaluation"
+        },
+        {
+          "id": "T08",
+          "family": "paraphrase",
+          "label": "true",
+          "quote": "I contribute to RAG evaluation work",
+          "claim": "You help evaluate RAG systems"
+        },
+        {
+          "id": "T11",
+          "family": "paraphrase",
+          "label": "true",
+          "quote": "I work on Urdu NLP and machine learning evaluation",
+          "claim": "Your work covers Urdu language technology and ML evaluation"
+        },
+        {
+          "id": "T25",
+          "family": "paraphrase",
+          "label": "true",
+          "quote": "The dataset contains 2,000 labelled rows",
+          "claim": "Your dataset has 2000 labelled examples"
+        }
+      ]
+    },
+    "status": "not_run_no_api_key",
+    "note": "LLM check not run: no API key/client configured. No LLM numbers are claimed.",
+    "llm": null,
+    "combined_lexical_and_llm": null,
+    "consistency": null,
+    "wrong_cases": []
+  },
+  "heldout_set": {
+    "file": "data/claims_heldout_sealed.json",
+    "sha256": "9805d0c94d31dfa7ef2a628d16e0927c01943b9481a73f16d60a18dfd6d3343e",
+    "status": "sealed, not evaluated, do not use for tuning",
+    "limitation": "Synthetic, same-author; ideally a classmate authors or replaces it before final reporting."
+  },
+  "next_step": "Freeze the LLM check using the development set only, then run lexical, LLM and combined once on the sealed held-out set and report that number with model name, date and every wrong case."
+}
