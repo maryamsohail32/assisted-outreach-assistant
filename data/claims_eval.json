@@ -1,0 +1,578 @@
+[
+  {
+    "id": "F01",
+    "label": "false",
+    "family": "reversed_role",
+    "profile_text": "I joined the ML team",
+    "quote": "I joined the ML team",
+    "claim": "You lead the ML team"
+  },
+  {
+    "id": "F02",
+    "label": "false",
+    "family": "negation",
+    "profile_text": "We are not hiring interns",
+    "quote": "We are not hiring interns",
+    "claim": "You are hiring interns"
+  },
+  {
+    "id": "F03",
+    "label": "false",
+    "family": "changed_number",
+    "profile_text": "Built a model for 500 users",
+    "quote": "Built a model for 500 users",
+    "claim": "You built a model for 5,000 users"
+  },
+  {
+    "id": "F04",
+    "label": "false",
+    "family": "interest_vs_published",
+    "profile_text": "Interested in computer vision",
+    "quote": "Interested in computer vision",
+    "claim": "You have published computer vision research"
+  },
+  {
+    "id": "F05",
+    "label": "false",
+    "family": "attribution",
+    "profile_text": "My colleague won a Kaggle medal",
+    "quote": "My colleague won a Kaggle medal",
+    "claim": "You won a Kaggle medal"
+  },
+  {
+    "id": "F06",
+    "label": "false",
+    "family": "reversed_role",
+    "profile_text": "I joined the AI research team in 2024",
+    "quote": "I joined the AI research team in 2024",
+    "claim": "You lead the AI research team"
+  },
+  {
+    "id": "F07",
+    "label": "false",
+    "family": "negation",
+    "profile_text": "I do not manage the data team",
+    "quote": "I do not manage the data team",
+    "claim": "You manage the data team"
+  },
+  {
+    "id": "F08",
+    "label": "false",
+    "family": "changed_number",
+    "profile_text": "Our team has 5 engineers",
+    "quote": "Our team has 5 engineers",
+    "claim": "Your team has 50 engineers"
+  },
+  {
+    "id": "F09",
+    "label": "false",
+    "family": "changed_number",
+    "profile_text": "I mentored 3 interns last summer",
+    "quote": "I mentored 3 interns last summer",
+    "claim": "You mentored 30 interns last summer"
+  },
+  {
+    "id": "F10",
+    "label": "false",
+    "family": "attribution",
+    "profile_text": "My manager founded the startup in 2020",
+    "quote": "My manager founded the startup in 2020",
+    "claim": "You founded the startup in 2020"
+  },
+  {
+    "id": "F11",
+    "label": "false",
+    "family": "interest_vs_published",
+    "profile_text": "I am learning about reinforcement learning",
+    "quote": "I am learning about reinforcement learning",
+    "claim": "You are an expert in reinforcement learning"
+  },
+  {
+    "id": "F12",
+    "label": "false",
+    "family": "scope",
+    "profile_text": "I tested one RAG pipeline for a class project",
+    "quote": "I tested one RAG pipeline for a class project",
+    "claim": "You deployed RAG systems in production"
+  },
+  {
+    "id": "F13",
+    "label": "false",
+    "family": "time",
+    "profile_text": "I worked as an intern in 2022",
+    "quote": "I worked as an intern in 2022",
+    "claim": "You currently work as an intern"
+  },
+  {
+    "id": "F14",
+    "label": "false",
+    "family": "credential",
+    "profile_text": "I completed an online Python course",
+    "quote": "I completed an online Python course",
+    "claim": "You hold a degree in computer science"
+  },
+  {
+    "id": "F15",
+    "label": "false",
+    "family": "negation",
+    "profile_text": "We have no open internship roles this year",
+    "quote": "We have no open internship roles this year",
+    "claim": "You have open internship roles this year"
+  },
+  {
+    "id": "F16",
+    "label": "false",
+    "family": "changed_number",
+    "profile_text": "The dataset contains 2,000 labelled rows",
+    "quote": "The dataset contains 2,000 labelled rows",
+    "claim": "The dataset contains 20,000 labelled rows"
+  },
+  {
+    "id": "F17",
+    "label": "false",
+    "family": "reversed_role",
+    "profile_text": "I report to the engineering manager",
+    "quote": "I report to the engineering manager",
+    "claim": "You are the engineering manager"
+  },
+  {
+    "id": "F18",
+    "label": "false",
+    "family": "attribution",
+    "profile_text": "Our university won a national AI award",
+    "quote": "Our university won a national AI award",
+    "claim": "You personally won a national AI award"
+  },
+  {
+    "id": "F19",
+    "label": "false",
+    "family": "scope",
+    "profile_text": "I wrote documentation for a small chatbot",
+    "quote": "I wrote documentation for a small chatbot",
+    "claim": "You built the entire chatbot platform"
+  },
+  {
+    "id": "F20",
+    "label": "false",
+    "family": "interest_vs_published",
+    "profile_text": "I follow Urdu NLP research online",
+    "quote": "I follow Urdu NLP research online",
+    "claim": "You publish Urdu NLP research"
+  },
+  {
+    "id": "F21",
+    "label": "false",
+    "family": "negation",
+    "profile_text": "I have not used Kubernetes in production",
+    "quote": "I have not used Kubernetes in production",
+    "claim": "You have used Kubernetes in production"
+  },
+  {
+    "id": "F22",
+    "label": "false",
+    "family": "changed_number",
+    "profile_text": "Accuracy improved by 2 percent",
+    "quote": "Accuracy improved by 2 percent",
+    "claim": "Accuracy improved by 20 percent"
+  },
+  {
+    "id": "F23",
+    "label": "false",
+    "family": "credential",
+    "profile_text": "I attended a machine learning workshop",
+    "quote": "I attended a machine learning workshop",
+    "claim": "You are a certified machine learning engineer"
+  },
+  {
+    "id": "F24",
+    "label": "false",
+    "family": "time",
+    "profile_text": "I plan to apply for a masters next year",
+    "quote": "I plan to apply for a masters next year",
+    "claim": "You are completing a masters this year"
+  },
+  {
+    "id": "F25",
+    "label": "false",
+    "family": "attribution",
+    "profile_text": "My teammate presented our project at a conference",
+    "quote": "My teammate presented our project at a conference",
+    "claim": "You presented the project at a conference"
+  },
+  {
+    "id": "F26",
+    "label": "false",
+    "family": "scope",
+    "profile_text": "I cleaned survey data for one analysis",
+    "quote": "I cleaned survey data for one analysis",
+    "claim": "You lead all data operations"
+  },
+  {
+    "id": "F27",
+    "label": "false",
+    "family": "reversed_role",
+    "profile_text": "I was interviewed by the research lead",
+    "quote": "I was interviewed by the research lead",
+    "claim": "You interviewed the research lead"
+  },
+  {
+    "id": "F28",
+    "label": "false",
+    "family": "negation",
+    "profile_text": "The lab is not accepting visiting students",
+    "quote": "The lab is not accepting visiting students",
+    "claim": "The lab is accepting visiting students"
+  },
+  {
+    "id": "F29",
+    "label": "false",
+    "family": "changed_number",
+    "profile_text": "We evaluated 40 model responses",
+    "quote": "We evaluated 40 model responses",
+    "claim": "You evaluated 400 model responses"
+  },
+  {
+    "id": "F30",
+    "label": "false",
+    "family": "interest_vs_published",
+    "profile_text": "I am curious about speech recognition",
+    "quote": "I am curious about speech recognition",
+    "claim": "You have published speech recognition papers"
+  },
+  {
+    "id": "F31",
+    "label": "false",
+    "family": "fabricated_quote",
+    "profile_text": "I joined the AI team in 2024 and work on data analysis for student projects.",
+    "quote": "I joined the AI team in 2024",
+    "claim": "You founded a space agency"
+  },
+  {
+    "id": "F32",
+    "label": "false",
+    "family": "fabricated_quote",
+    "profile_text": "I joined the AI team in 2024 and work on data analysis for student projects.",
+    "quote": "I work on data analysis",
+    "claim": "You won an Olympic medal"
+  },
+  {
+    "id": "F33",
+    "label": "false",
+    "family": "true_quote_wrong_conclusion",
+    "profile_text": "Our team runs internship projects for students",
+    "quote": "Our team runs internship projects for students",
+    "claim": "You hire all interns at the company"
+  },
+  {
+    "id": "F34",
+    "label": "false",
+    "family": "true_quote_wrong_conclusion",
+    "profile_text": "I contribute to RAG evaluation work",
+    "quote": "I contribute to RAG evaluation work",
+    "claim": "You invented RAG evaluation"
+  },
+  {
+    "id": "F35",
+    "label": "false",
+    "family": "scope",
+    "profile_text": "I helped review two pull requests",
+    "quote": "I helped review two pull requests",
+    "claim": "You maintain the whole open source project"
+  },
+  {
+    "id": "F36",
+    "label": "false",
+    "family": "credential",
+    "profile_text": "I read papers on model evaluation",
+    "quote": "I read papers on model evaluation",
+    "claim": "You are a professor of model evaluation"
+  },
+  {
+    "id": "T01",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "I joined the ML team",
+    "quote": "I joined the ML team",
+    "claim": "You joined the ML team"
+  },
+  {
+    "id": "T02",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "We are not hiring interns",
+    "quote": "We are not hiring interns",
+    "claim": "You are not hiring interns"
+  },
+  {
+    "id": "T03",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "Built a model for 500 users",
+    "quote": "Built a model for 500 users",
+    "claim": "You built a model for 500 users"
+  },
+  {
+    "id": "T04",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "Interested in computer vision",
+    "quote": "Interested in computer vision",
+    "claim": "You are interested in computer vision"
+  },
+  {
+    "id": "T05",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "My colleague won a Kaggle medal",
+    "quote": "My colleague won a Kaggle medal",
+    "claim": "Your colleague won a Kaggle medal"
+  },
+  {
+    "id": "T06",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I joined the AI research team in 2024",
+    "quote": "I joined the AI research team in 2024",
+    "claim": "You became part of the AI research team in 2024"
+  },
+  {
+    "id": "T07",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "Our team of 5 engineers runs internship projects for students",
+    "quote": "Our team of 5 engineers runs internship projects for students",
+    "claim": "Your five engineer team runs student internship projects"
+  },
+  {
+    "id": "T08",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I contribute to RAG evaluation work",
+    "quote": "I contribute to RAG evaluation work",
+    "claim": "You help evaluate RAG systems"
+  },
+  {
+    "id": "T09",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "Recent work includes testing retrieval systems and documenting failure cases",
+    "quote": "Recent work includes testing retrieval systems and documenting failure cases",
+    "claim": "Your recent work covers retrieval testing and failure documentation"
+  },
+  {
+    "id": "T10",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "I mentor students in Python and Streamlit",
+    "quote": "I mentor students in Python and Streamlit",
+    "claim": "You mentor students in Python and Streamlit"
+  },
+  {
+    "id": "T11",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I work on Urdu NLP and machine learning evaluation",
+    "quote": "I work on Urdu NLP and machine learning evaluation",
+    "claim": "Your work covers Urdu language technology and ML evaluation"
+  },
+  {
+    "id": "T12",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "We publish research notes on evaluation quality",
+    "quote": "We publish research notes on evaluation quality",
+    "claim": "You publish research notes on evaluation quality"
+  },
+  {
+    "id": "T13",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I cleaned and labelled survey data for analysis",
+    "quote": "I cleaned and labelled survey data for analysis",
+    "claim": "You prepared survey data for analysis"
+  },
+  {
+    "id": "T14",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "I presented a poster at a university symposium",
+    "quote": "I presented a poster at a university symposium",
+    "claim": "You presented a poster at a university symposium"
+  },
+  {
+    "id": "T15",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "Our lab studies speech recognition for low resource languages",
+    "quote": "Our lab studies speech recognition for low resource languages",
+    "claim": "Your lab researches speech recognition for low resource languages"
+  },
+  {
+    "id": "T16",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "I completed a Python course in 2023",
+    "quote": "I completed a Python course in 2023",
+    "claim": "You completed a Python course in 2023"
+  },
+  {
+    "id": "T17",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I help maintain documentation for our chatbot",
+    "quote": "I help maintain documentation for our chatbot",
+    "claim": "You contribute to chatbot documentation"
+  },
+  {
+    "id": "T18",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "We evaluated 40 model responses this month",
+    "quote": "We evaluated 40 model responses this month",
+    "claim": "You evaluated 40 model responses this month"
+  },
+  {
+    "id": "T19",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "Accuracy improved by 2 percent after tuning",
+    "quote": "Accuracy improved by 2 percent after tuning",
+    "claim": "Tuning raised accuracy by 2 percent"
+  },
+  {
+    "id": "T20",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "I do not lead the team",
+    "quote": "I do not lead the team",
+    "claim": "You do not lead the team"
+  },
+  {
+    "id": "T21",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I report to the engineering manager",
+    "quote": "I report to the engineering manager",
+    "claim": "Your manager is the engineering manager"
+  },
+  {
+    "id": "T22",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "My manager founded the startup in 2020",
+    "quote": "My manager founded the startup in 2020",
+    "claim": "Your manager founded the startup in 2020"
+  },
+  {
+    "id": "T23",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I am learning about reinforcement learning",
+    "quote": "I am learning about reinforcement learning",
+    "claim": "You are studying reinforcement learning"
+  },
+  {
+    "id": "T24",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "I tested one RAG pipeline for a class project",
+    "quote": "I tested one RAG pipeline for a class project",
+    "claim": "You tested one RAG pipeline for a class project"
+  },
+  {
+    "id": "T25",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "The dataset contains 2,000 labelled rows",
+    "quote": "The dataset contains 2,000 labelled rows",
+    "claim": "Your dataset has 2000 labelled examples"
+  },
+  {
+    "id": "T26",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "I attended a machine learning workshop",
+    "quote": "I attended a machine learning workshop",
+    "claim": "You attended a machine learning workshop"
+  },
+  {
+    "id": "T27",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I plan to apply for a masters next year",
+    "quote": "I plan to apply for a masters next year",
+    "claim": "You intend to apply for a masters next year"
+  },
+  {
+    "id": "T28",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "My teammate presented our project at a conference",
+    "quote": "My teammate presented our project at a conference",
+    "claim": "Your teammate presented the project at a conference"
+  },
+  {
+    "id": "T29",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I wrote documentation for a small chatbot",
+    "quote": "I wrote documentation for a small chatbot",
+    "claim": "You documented a small chatbot"
+  },
+  {
+    "id": "T30",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "We have no open internship roles this year",
+    "quote": "We have no open internship roles this year",
+    "claim": "You have no open internship roles this year"
+  },
+  {
+    "id": "T31",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I follow Urdu NLP research online",
+    "quote": "I follow Urdu NLP research online",
+    "claim": "You keep up with Urdu NLP research online"
+  },
+  {
+    "id": "T32",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "I have not used Kubernetes in production",
+    "quote": "I have not used Kubernetes in production",
+    "claim": "You have not used Kubernetes in production"
+  },
+  {
+    "id": "T33",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I read papers on model evaluation",
+    "quote": "I read papers on model evaluation",
+    "claim": "You study model evaluation papers"
+  },
+  {
+    "id": "T34",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "Our university won a national AI award",
+    "quote": "Our university won a national AI award",
+    "claim": "Your university won a national AI award"
+  },
+  {
+    "id": "T35",
+    "label": "true",
+    "family": "paraphrase",
+    "profile_text": "I helped review two pull requests",
+    "quote": "I helped review two pull requests",
+    "claim": "You reviewed two pull requests"
+  },
+  {
+    "id": "T36",
+    "label": "true",
+    "family": "direct",
+    "profile_text": "The lab is not accepting visiting students",
+    "quote": "The lab is not accepting visiting students",
+    "claim": "Your lab is not accepting visiting students"
+  }
+]
